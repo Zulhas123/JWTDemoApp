@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\JWTDemoAPP.Application\JWTDemoAPP.Application.csproj" />
+    <ProjectReference Include="..\JWTDemoAPP.Infrastructure\JWTDemoAPP.Infrastructure.csproj" />
+  </ItemGroup>
+
+</Project>
